@@ -1,0 +1,6 @@
+{
+  "name": "Equipbay",
+  "description": "Live 3D equipment rental yard operations dashboard with fleet status, animated delivery truck, rentals, service tracking, and revenue telemetry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
